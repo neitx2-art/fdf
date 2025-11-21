@@ -1,0 +1,85 @@
+/* style.css */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f3e8; /* Màu kem/vàng nhạt */
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: #d90429; /* Màu đỏ may mắn */
+    font-size: 2.5em;
+    border-bottom: 3px solid gold;
+    padding-bottom: 10px;
+}
+
+#loi-chuc {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+/* Trang trí Câu Đố */
+#quiz-box {
+    background-color: #fff0d9; /* Vàng nhạt */
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #d90429;
+}
+
+#options-container button {
+    background-color: #ffb703; /* Màu vàng cam */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#options-container button:hover {
+    background-color: #fb8500;
+    transform: translateY(-2px);
+}
+
+#submit-button {
+    background-color: #d90429; /* Đỏ may mắn */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+#submit-button:hover {
+    background-color: #ef233c;
+}
+
+/* Hiệu ứng và Ẩn/Hiện */
+.hidden {
+    display: none;
+}
+.correct { 
+    color: #28a745; /* Màu xanh lá đậm */ 
+    font-weight: bold; 
+}
+.incorrect { 
+    color: red; 
+    font-weight: bold; 
+}
+
+/* Style cho dấu tick xanh (sử dụng ký tự Unicode) */
+.correct-icon::before {
+    content: "✅"; 
+    margin-right: 10px;
+    font-size: 1.5em; 
+    vertical-align: middle;
+}
